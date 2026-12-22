@@ -60,3 +60,9 @@ time, then filename for ties. A download that kept its old timestamp might be fu
 Moves and copies fail if the name is taken. Cancellation and errors exit nonzero. Only `peek` and `path` normally write to stdout.
 
 Released under the WTFPL. 
+
+Copyright © 2026 Eric Coleman eric@epiccoleman.com
+
+This work is free. You can redistribute it and/or modify it under the
+terms of the Do What The Fuck You Want To Public License, Version 2,
+as published by Sam Hocevar. See the LICENSE file for more details.
